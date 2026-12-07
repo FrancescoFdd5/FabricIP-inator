@@ -74,9 +74,9 @@ Il programma si chiama **FabricIP-inator**. Il pacchetto Python resta `netmap`
 ### Ogni modifica, in quest'ordine
 
 1. `archivia.bat` **prima** di toccare il sorgente: congela in
-   `archive/<versione attuale>` il codice di quella versione. Il progetto
-   non e' sotto git, e l'archivio e' l'unico modo di ritrovare il codice di
-   un exe consegnato.
+   `archive/<versione attuale>` il codice di quella versione. Per le
+   versioni fino alla 1.1.0 l'archivio e' l'unico modo di ritrovare il
+   codice di un exe consegnato: git parte dalla 1.2.0.
 2. Si alza il numero in `version.txt`.
 3. Si modifica, con i test: `python -m unittest discover -s tests -t .`
 4. `archivia.bat` di nuovo, a lavoro finito.
@@ -115,6 +115,23 @@ README, test. Moduli, classi e funzioni del pacchetto hanno nomi inglesi.
 
 `out/`, `raw/` e gli inventari veri (`inventory.yaml`, `inventory.*.yaml`)
 contengono la rete del cliente: restano fuori da git e da `archivia.bat`.
+
+### Git e GitHub
+
+Il repository e' **pubblico**: https://github.com/FrancescoFdd5/FabricIP-inator.
+Quello che entra in un commit resta nella storia anche se poi lo si toglie.
+
+- Nessun riferimento all'utente o all'azienda, nessun dato del cliente.
+  Prima di ogni push si cercano nel contenuto in stage nomi di sito, IP,
+  MAC e seriali veri (`git grep --cached`). I campioni nuovi in
+  `tests/samples/` si anonimizzano come dice il loro README.
+- Autore dei commit: "Console di Spilamberto" con l'email noreply di
+  GitHub, gia' impostati nella configurazione locale del repository.
+- `archive/` resta fuori dal repository: le copie fino alla 1.1.0 hanno
+  nei campioni la rete vera del cliente.
+- Le release si chiamano `v<versione>` e hanno allegato l'exe che compila
+  l'utente. Prima di allegarlo se ne controlla il contenuto con i reader
+  di PyInstaller: niente percorsi assoluti, niente nomi personali.
 
 ### Quello che arriva dalla rete e' dato ostile
 
