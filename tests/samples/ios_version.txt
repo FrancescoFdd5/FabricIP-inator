@@ -1,0 +1,21 @@
+Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.9.4a, RELEASE SOFTWARE (fc4)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2023 by Cisco Systems, Inc.
+Compiled Thu 19-Oct-23 05:21 by mcpre
+
+SW-DIST-01 uptime is 1 year, 6 weeks, 2 days, 3 hours, 10 minutes
+Uptime for this control processor is 1 year, 6 weeks, 2 days, 3 hours, 12 minutes
+System returned to ROM by Reload Command
+System restarted at 09:12:33 CET Mon Sep 1 2025
+System image file is "flash:packages.conf"
+
+cisco C9300-24T (X86) processor with 1331521K/6147K bytes of memory.
+Processor board ID FOC2345X6YZ
+1 Virtual Ethernet interface
+28 Gigabit Ethernet interfaces
+2048K bytes of non-volatile configuration memory.
+
+Base Ethernet MAC Address          : 00:05:73:a7:aa:01
+Motherboard Assembly Number        : 73-18271-04
+Model Number                       : C9300-24T
+System Serial Number               : FOC2345X6YZ

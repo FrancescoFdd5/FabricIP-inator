@@ -1,0 +1,48 @@
+             Restricted Rights Legend
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) of the Commercial
+Computer Software - Restricted Rights clause at FAR sec. 52.227-19 and
+subparagraph (c) (1) (ii) of the Rights in Technical Data and Computer
+Software clause at DFARS sec. 252.227-7013.
+
+            Cisco Systems, Inc.
+            170 West Tasman Drive
+            San Jose, California 95134-1706
+
+This product contains some software licensed under the
+"GNU General Public License, version 2" provided with
+ABSOLUTELY NO WARRANTY under the terms of
+"GNU General Public License, version 2", available here:
+http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+This product contains some software licensed under the
+"GNU Lesser General Public License, version 2.1" provided
+with ABSOLUTELY NO WARRANTY under the terms of "GNU Lesser
+General Public License, version 2.1", available here:
+http://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+Cisco AP Software, (ap1g4), C1832, RELEASE SOFTWARE
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2026 by Cisco Systems, Inc.
+Compiled Tue Aug 26 11:32:56 GMT 2025
+
+ROM: Bootstrap program is U-Boot boot loader
+BOOTLDR: U-Boot boot loader Version 42
+
+500101-AP02 uptime is 3 days, 11 hours, 45 minutes
+Last reload time   : Fri Oct 23 03:24:07 UTC 2026
+Last reload reason : reload command
+
+cisco AIR-AP1832I-E-K9 ARMv7 Processor rev 0 (v7l) with 996240/618600K bytes of memory.
+Processor board ID KWC0000A001
+AP Running Image     : 17.12.6.28
+Primary Boot Image   : 17.12.6.28
+Backup Boot Image    : 17.12.5.202
+1 Gigabit Ethernet interfaces
+2 802.11 Radios
+
+Base ethernet MAC Address            : 84:F1:47:00:10:01
+PCB Serial Number                    : KWC0000A001
+Top Assembly Serial Number           : KWC0000A001
+Product/Model Number                 : AIR-AP1832I-E-K9

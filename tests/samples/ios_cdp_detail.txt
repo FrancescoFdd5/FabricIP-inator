@@ -1,0 +1,49 @@
+-------------------------
+Device ID: SW-DIST-01.corp.local
+Entry address(es):
+  IP address: 10.0.0.11
+Platform: cisco C9300-24T,  Capabilities: Router Switch IGMP
+Interface: GigabitEthernet1/0/49,  Port ID (outgoing port): GigabitEthernet1/0/1
+Holdtime : 143 sec
+
+Version :
+Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.9.4a, RELEASE SOFTWARE (fc4)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2023 by Cisco Systems, Inc.
+
+advertisement version: 2
+VTP Management Domain: ''
+Native VLAN: 1
+Duplex: full
+Management address(es):
+  IP address: 10.0.0.11
+
+-------------------------
+Device ID: SEP00AABBCCDDEE
+Entry address(es):
+  IP address: 10.20.0.55
+Platform: Cisco IP Phone 8841,  Capabilities: Host Phone Two-port Mac Relay
+Interface: GigabitEthernet1/0/12,  Port ID (outgoing port): Port 1
+Holdtime : 160 sec
+
+Version :
+sip88xx.12-8-1-0001-37
+
+advertisement version: 2
+Duplex: full
+Power drawn: 3.840 Watts
+
+-------------------------
+Device ID: AP-SALA-RIUNIONI
+Entry address(es):
+  IP address: 10.30.0.14
+Platform: cisco C9120AXI-E,  Capabilities: Trans-Bridge
+Interface: GigabitEthernet1/0/20,  Port ID (outgoing port): GigabitEthernet0
+Holdtime : 131 sec
+
+Version :
+Cisco AP Software, ap1g7 Version 17.9.4.27
+
+advertisement version: 2
+Duplex: full
+Power drawn: 25.500 Watts

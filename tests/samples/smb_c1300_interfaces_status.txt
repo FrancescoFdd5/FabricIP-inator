@@ -1,0 +1,16 @@
+                                              Flow Link          Back   Mdix
+Port      Type         Duplex  Speed Neg      ctrl State       Pressure Mode
+--------- ------------ ------  ----- -------- ---- ----------- -------- -------
+gi1       1G-Copper      --      --     --     --  Down           --     --
+gi2       1G-Copper    Full    1000  Enabled  Off  Up          Disabled Off
+gi6       1G-Copper    Full    1000  Enabled  Off  Up          Disabled On
+gi9       1G-Copper    Full    100   Enabled  Off  Up          Disabled On
+gi47      1G-Copper    Full    1000  Enabled  Off  Up          Disabled Off
+gi49      1G-Fiber     Full    1000  Disabled Off  Up          Disabled Off
+gi50      1G-Fiber       --      --     --     --  Down           --     --
+
+                                          Flow    Link
+Ch       Type    Duplex  Speed  Neg      control  State
+-------- ------- ------  -----  -------- -------  -----------
+Po1         --     --      --      --       --    Not Present
+Po2         --     --      --      --       --    Not Present

@@ -1,0 +1,10 @@
+# Raccolta dati via SSH dagli apparati Cisco.
+# netmiko porta con se' paramiko, textfsm e ntc-templates.
+netmiko>=4.3.0
+
+# Lettura del file di inventario.
+PyYAML>=6.0
+
+# Nota: l'HTML viene generato senza template engine e il disegno usa
+# vis-network via CDN (oppure una copia locale con --embed-js), quindi
+# non serve nient'altro.

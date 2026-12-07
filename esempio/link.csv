@@ -1,0 +1,5 @@
+﻿apparato_a;porta_a;apparato_b;porta_b;protocolli;confermato_da_entrambi;port_channel;porte_fisiche_a;porte_fisiche_b;velocita;descrizione
+FW-PERIMETRO-01;Gi0/0/1;SW-CORE-01;Eth1/5;lldp;no;;;;10G;Firewall perimetrale
+SW-ACCESS-01;Gi1/0/49;SW-DIST-01;Gi1/0/1;cdp+lldp;si;;;;1000;Uplink distribuzione
+SW-CORE-01;Po1;SW-DIST-01;Po1;cdp+lldp;si;Po1;Eth1/1 Eth1/2;Te1/1/1 Te1/1/2;10G;Po1 verso SW-DIST-01
+SW-DIST-01;Gi1/0/2;SW-SMB-MAGAZZINO;Gi1;cdp+lldp;si;;;;1000;Accesso magazzino

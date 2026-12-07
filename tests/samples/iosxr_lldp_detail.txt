@@ -1,0 +1,40 @@
+Capability codes:
+        (R) Router, (B) Bridge, (T) Telephone, (C) DOCSIS Cable Device
+        (W) WLAN Access Point, (P) Repeater, (S) Station, (O) Other
+
+------------------------------------------------
+Local Interface: TenGigE0/0/0/1
+Chassis id: 1.1.1.1
+Port id: Te1/1/4
+Port Description: verso-core-campus
+System Name: SW-CORE-01
+
+System Description:
+Cisco Nexus Operating System (NX-OS) Software 9.3(10)
+
+Time remaining: 101 seconds
+Hold Time: 120 seconds
+System Capabilities: R,B
+Enabled Capabilities: R,B
+Management Addresses:
+  IPv4 address: 10.0.0.1
+Peer MAC Address: 00:05:73:a7:12:34
+
+------------------------------------------------
+Local Interface: TenGigE0/0/0/2
+Chassis id: 00bb.ccdd.ee01
+Port id: Gi0/0/1
+Port Description: not advertised
+System Name: FW-PERIMETRO-01
+
+System Description:
+Cisco Firepower Threat Defense 7.2.5
+
+Time remaining: 95 seconds
+Hold Time: 120 seconds
+System Capabilities: R
+Enabled Capabilities: R
+Management Addresses:
+  IPv4 address: 10.0.0.250
+
+Total entries displayed: 2

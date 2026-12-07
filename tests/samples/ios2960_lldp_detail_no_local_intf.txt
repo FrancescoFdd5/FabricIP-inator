@@ -1,0 +1,132 @@
+------------------------------------------------
+Chassis id: POS-TERM1
+Port id: d0f4.0500.1002
+Port Description - not advertised
+System Name - not advertised
+System Description - not advertised
+
+Time remaining: 3018 seconds
+System Capabilities - not advertised
+Enabled Capabilities - not advertised
+Management Addresses - not advertised
+Auto Negotiation - supported, enabled
+Physical media capabilities:
+    1000baseT(FD)
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+
+MED Information:
+
+    MED Codes:
+          (NP) Network Policy, (LI) Location Identification
+          (PS) Power Source Entity, (PD) Power Device
+          (IN) Inventory
+
+    Inventory information - not advertised
+    Capabilities: 
+    Device type: Endpoint Class I
+    Network Policies - not advertised
+    Power requirements - not advertised
+    Location - not advertised
+------------------------------------------------
+Chassis id: ac17.c800.1016
+Port id: 1
+Port Description: lan port 1
+System Name: MX67-02.LAB-102
+
+System Description: 
+Meraki MX67 Router/Security Appliance
+
+Time remaining: 113 seconds
+System Capabilities: R
+Enabled Capabilities: R
+Management Addresses - not advertised
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+------------------------------------------------
+Chassis id: f41f.c200.1017
+Port id: Gi0/2
+Port Description: GigabitEthernet0/2
+System Name: LAB-102-SW01
+          
+System Description: 
+Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 12.2(55)SE7, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2013 by Cisco Systems, Inc.
+Compiled Mon 28-Jan-13 10:22 by prod_rel_team
+
+Time remaining: 94 seconds
+System Capabilities: B
+Enabled Capabilities: B
+Management Addresses:
+    IP: 10.10.20.11
+Auto Negotiation - supported, enabled
+Physical media capabilities:
+    1000baseT(FD)
+    100base-TX(FD)
+    100base-TX(HD)
+    10base-T(FD)
+    10base-T(HD)
+Media Attachment Unit type: 16
+Vlan ID: 1
+------------------------------------------------
+Chassis id: ac17.c800.1018
+Port id: 1
+Port Description: internet port 1
+System Name: MX67-01.LAB-102
+
+System Description: 
+Meraki MX67 Router/Security Appliance
+
+Time remaining: 98 seconds
+System Capabilities: R
+Enabled Capabilities: R
+Management Addresses - not advertised
+Auto Negotiation - not supported
+Physical media capabilities - not advertised
+Media Attachment Unit type - not advertised
+Vlan ID: - not advertised
+------------------------------------------------
+Chassis id: 10.50.20.212
+Port id: CC7F75001011:P1
+Port Description: SW PORT
+System Name: SEPCC7F75001011
+
+System Description: 
+Cisco IP Phone 7821, V1, sip78xx.12-8-1-0101-482.loads
+
+Time remaining: 139 seconds
+System Capabilities: B,T
+Enabled Capabilities: B,T
+Management Addresses:
+    IP: 10.50.20.212
+Auto Negotiation - supported, enabled
+Physical media capabilities:
+    100base-TX(FD)
+    100base-TX(HD)
+    10base-T(FD)
+    10base-T(HD)
+Media Attachment Unit type: 16
+Vlan ID: - not advertised
+
+MED Information:
+
+    MED Codes:
+          (NP) Network Policy, (LI) Location Identification
+          (PS) Power Source Entity, (PD) Power Device
+          (IN) Inventory
+
+    H/W revision: 1
+    F/W revision: sboot2.78xx.12-8-1-0101-482.sbn
+    S/W revision: sip78xx.12-8-1-0101-482.loads
+    Serial number: WZP0000A002
+    Manufacturer: Cisco Systems, Inc.
+    Model: CP-7821
+    Capabilities: NP, PD, IN
+    Device type: Endpoint Class III
+    Network Policy(Voice): VLAN 6, tagged, Layer-2 priority: 5, DSCP: 46
+    Network Policy(Voice Signal): VLAN 6, tagged, Layer-2 priority: 4, DSCP: 32
+    PD device, Power source: Local, Power Priority: Unknown, Wattage: 3.3
+    Location - not advertised

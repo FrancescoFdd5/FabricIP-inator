@@ -1,0 +1,100 @@
+# Inventario di esempio: copia questo file in inventory.yaml e adattalo.
+#
+# Serve solo se lavori da riga di comando o vuoi riusare sempre lo stesso
+# elenco: dalla finestra (python -m netmap --gui) si puo' importare da qui
+# e risalvare, e gli apparati si aggiungono a mano.
+#
+# Le password NON vanno scritte qui.  Si indica il nome della variabile
+# d'ambiente da cui leggerle, cosi' il file si puo' versionare:
+#
+#   PowerShell   $env:NETMAP_USERNAME = "svc-netmap"
+#                $env:NETMAP_PASSWORD = "..."
+#   bash         export NETMAP_USERNAME=svc-netmap
+#                export NETMAP_PASSWORD=...
+#
+# Basta un utente in sola lettura: vengono inviati soltanto comandi "show".
+
+defaults:
+  os: auto                    # auto | ios | nxos | iosxr | smb
+  transport: auto             # auto (prima SSH, poi telnet) | telnet-ssh (prima
+                              # il telnet) | ssh | telnet
+  # port: 22                  # se omessa: 22 per SSH, 23 per telnet
+  timeout: 20                 # secondi per stabilire la connessione
+  read_timeout: 60            # secondi per la risposta a un comando
+  collect_interfaces: true    # show interfaces status (descrizioni e velocita')
+  collect_stp: true           # show spanning-tree root (root bridge e livelli)
+
+# Credenziali da provare, in ordine, finche' una funziona.  Su un sito con
+# apparati di eta' diverse e' normale averne due o tre.
+#
+# Nota: un rifiuto di connessione (porta chiusa) fa passare subito all'altro
+# protocollo senza riprovare le altre credenziali, cosi' non si accumulano
+# tentativi di autenticazione falliti dove c'e' AAA.
+credentials:
+  - username_env: NETMAP_USERNAME
+    password_env: NETMAP_PASSWORD
+    secret_env: NETMAP_SECRET   # enable secret, solo se serve
+
+  - username: admin
+    password_env: NETMAP_PASSWORD_2
+    label: vecchi apparati
+
+discovery:
+  # Con crawl: false si interrogano solo gli apparati elencati sotto.
+  # Con crawl: true si seguono i vicini CDP/LLDP fino a max_depth.
+  crawl: false
+  max_depth: 2
+  workers: 8
+
+  # Di norma il crawl si ferma all'ossatura: switch, router, firewall.  Con
+  # true si collega anche agli access point, che da CDP non dichiarano il
+  # seriale: lo si legge da `show inventory`.  Allunga la scansione.
+  poll_access_points: false
+
+  # Obbligatorio quando crawl e' true: si tentano connessioni SOLO verso
+  # indirizzi dentro queste reti.  Senza questo elenco il crawl si rifiuta
+  # di partire, per non andare a battere su apparati fuori perimetro.
+  allowed_subnets:
+    - 10.10.10.0/24
+
+  exclude_hosts:
+    - 10.10.10.254
+
+  # Nomi da non interrogare durante il crawl (regex, case insensitive).
+  exclude_name_patterns:
+    - '^AP-'
+
+filters:
+  # Ruoli da tenere in mappa.  Gli apparati dell'inventario restano sempre,
+  # anche se il loro ruolo non e' in elenco.
+  # Disponibili: switch, l3switch, router, firewall, wlc, ap, phone, server,
+  #              printer, camera, ups, host, unknown
+  include_roles: [switch, l3switch, router, firewall, wlc]
+  exclude_name_patterns: []
+
+devices:
+  # Forma breve: solo l'indirizzo, tutto il resto dai defaults.
+  - 10.10.10.11
+
+  - host: 10.10.10.12
+    name: LAB-101-SW02
+    os: ios
+    transport: telnet         # ha solo telnet: non si perde tempo con SSH
+
+  - host: 10.10.10.13
+    os: smb                   # CBS / C1300 / SG small business
+    transport: ssh
+
+  - host: 10.10.10.14
+    os: ios
+    transport: telnet-ssh     # SSH risponde ma non autentica: prima il telnet,
+                              # SSH resta come ripiego
+
+  - host: 10.10.10.10
+    os: ios
+    tier: 0                   # livello forzato: 0 = core, in cima al disegno
+
+  # Apparato con credenziali sue, diverse da quelle globali.
+  - host: 10.10.10.20
+    username: locale
+    password_env: NETMAP_PASSWORD_SW20

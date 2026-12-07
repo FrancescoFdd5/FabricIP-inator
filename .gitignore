@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# L'inventario vero contiene indirizzi e nomi degli apparati del cliente:
+# si versiona solo l'esempio.
+inventory.yaml
+inventory.*.yaml
+!inventory.example.yaml
+
+# Output delle scansioni e output grezzo dei comandi (--save-raw):
+# contengono la topologia del cliente.
+out/
+raw/
+
+# L'exe e i file di lavoro di PyInstaller (compila.bat): si rifanno.
+build/
+
+# Copie delle versioni (archivia.bat): quelle fino alla 1.1.0 hanno nei
+# campioni dei test la rete vera del cliente, non anonimizzata.
+archive/
+
+# Impostazioni locali di Claude Code: contengono percorsi della macchina.
+.claude/settings.local.json

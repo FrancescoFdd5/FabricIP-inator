@@ -1,0 +1,7 @@
+﻿apparato;ruolo;livello;modello;software;versione;seriale;ip_management;interrogato;raggiungibile;collegamenti;note
+SW-CORE-01;l3switch;0;Nexus9000 C93180YC-EX;nxos;9.3(10);FDO21120U5D;10.0.0.1;si;si;2;
+FW-PERIMETRO-01;firewall;1;;;Cisco Firepower Threat Defense 7.2.5;;10.0.0.250;no;si;1;"non interrogato: dati dedotti dagli annunci dei vicini; visto solo dal lato opposto del cavo"
+SW-DIST-01;l3switch;1;C9300-24T;ios;17.9.4a;FOC2345X6YZ;10.0.0.11;si;si;3;
+10.0.9.99;unknown;2;;;;;10.0.9.99;si;no;0;"non raggiungibile: nessun dato raccolto; timeout di connessione"
+SW-ACCESS-01;switch;2;WS-C2960X-48FPD-L;ios;15.2(7)E3;FOC1234X5YZ;10.0.1.21;si;si;1;
+SW-SMB-MAGAZZINO;switch;2;CBS350-24T-4G;smb;3.1.0.57;;10.0.1.22;si;si;1;

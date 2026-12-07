@@ -1,0 +1,25 @@
+Capability codes:
+    (R) Router, (B) Bridge, (T) Telephone, (C) DOCSIS Cable Device
+    (W) WLAN Access Point, (P) Repeater, (S) Station, (O) Other
+
+Device ID           Local Intf     Hold-time  Capability      Port ID
+POS-TERM1           Fa0/18         3601                       d0f4.0500.1002
+MX67-02             Fa0/3          120        R               1
+500102PC            Fa0/24         3601                       c4c6.e600.1003
+500102PC2           Fa0/46         3601                       fc5c.ee00.1004
+LAB-102-SW01        Gi0/1          120        B               Gi0/2
+MX67-01             Fa0/2          120        R               1
+SEPCC7F75001011     Fa0/34         180        B,T             CC7F75001011:P1
+SEPCC7F75001012     Fa0/37         180        B,T             CC7F75001012:P1
+SEPCC7F75001013     Fa0/30         180        B,T             CC7F75001013:P1
+SEP6CD6E3001014     Fa0/25         180        B,T             6CD6E3001014:P1
+SEPCC7F75001015     Fa0/32         180        B,T             CC7F75001015:P1
+500102WS            Fa0/43         3601                       c4c6.e600.1005
+LAB-102-SW04        Gi0/2          120        B               Gi0/1
+500102APPSRV01      Fa0/17         3601                       d45d.6400.1006
+500102KIOSK         Fa0/20         3601                       fc5c.ee00.1007
+500103CLIENT        Fa0/33         3601                       6c4b.9000.1008
+0003.2d00.1009      Fa0/47         3601                       0003.2d00.1009
+88ae.dd00.1010      Fa0/15         3601                       88ae.dd00.1010
+
+Total entries displayed: 18

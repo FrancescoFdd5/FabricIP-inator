@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="FabricIP-inator" agent="FabricIP-inator 1.2.0" type="device">
+  <diagram id="FabricIP-inator" name="Mappa di rete">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" value="SW-CORE-01&#10;Nexus9000 C93180YC-EX" style="sketch=0;html=1;pointerEvents=1;dashed=0;shadow=0;outlineConnect=0;align=center;verticalLabelPosition=bottom;verticalAlign=top;labelBackgroundColor=none;fontSize=11;shape=mxgraph.cisco.switches.layer_3_switch;fillColor=#005073;strokeColor=none;" tooltip="ruolo: l3switch; IP: 10.0.0.1; versione: 9.3(10); seriale: FDO21120U5D" vertex="1" parent="1">
+          <mxGeometry x="250" y="40" width="78" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="SW-DIST-01&#10;C9300-24T" style="sketch=0;html=1;pointerEvents=1;dashed=0;shadow=0;outlineConnect=0;align=center;verticalLabelPosition=bottom;verticalAlign=top;labelBackgroundColor=none;fontSize=11;shape=mxgraph.cisco.switches.layer_3_switch;fillColor=#005073;strokeColor=none;" tooltip="ruolo: l3switch; IP: 10.0.0.11; versione: 17.9.4a; seriale: FOC2345X6YZ" vertex="1" parent="1">
+          <mxGeometry x="355" y="220" width="78" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="SW-ACCESS-01&#10;WS-C2960X-48FPD-L" style="sketch=0;html=1;pointerEvents=1;dashed=0;shadow=0;outlineConnect=0;align=center;verticalLabelPosition=bottom;verticalAlign=top;labelBackgroundColor=none;fontSize=11;shape=mxgraph.cisco.switches.workgroup_switch;fillColor=#036897;strokeColor=none;" tooltip="ruolo: switch; IP: 10.0.1.21; versione: 15.2(7)E3; seriale: FOC1234X5YZ" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="78" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="SW-SMB-MAGAZZINO&#10;CBS350-24T-4G" style="sketch=0;html=1;pointerEvents=1;dashed=0;shadow=0;outlineConnect=0;align=center;verticalLabelPosition=bottom;verticalAlign=top;labelBackgroundColor=none;fontSize=11;shape=mxgraph.cisco.switches.workgroup_switch;fillColor=#036897;strokeColor=none;" tooltip="ruolo: switch; IP: 10.0.1.22; versione: 3.1.0.57" vertex="1" parent="1">
+          <mxGeometry x="250" y="400" width="78" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="FW-PERIMETRO-01" style="sketch=0;html=1;pointerEvents=1;dashed=0;shadow=0;outlineConnect=0;align=center;verticalLabelPosition=bottom;verticalAlign=top;labelBackgroundColor=none;fontSize=11;shape=mxgraph.cisco.security.firewall;fillColor=#b02a2a;strokeColor=none;" tooltip="ruolo: firewall; IP: 10.0.0.250; versione: Cisco Firepower Threat Defense 7.2.5; non interrogato: dati dedotti dagli annunci dei vicini; visto solo dal lato opposto del cavo" vertex="1" parent="1">
+          <mxGeometry x="145" y="220" width="78" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="10.0.9.99&#10;NON RAGGIUNGIBILE" style="rounded=1;whiteSpace=wrap;html=1;shadow=0;fontSize=11;fillColor=#8a8a8a;strokeColor=none;fontColor=#ffffff;opacity=50;" tooltip="ruolo: unknown; IP: 10.0.9.99; non raggiungibile: nessun dato raccolto; timeout di connessione" vertex="1" parent="1">
+          <mxGeometry x="460" y="400" width="78" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;endArrow=none;startArrow=none;fontSize=9;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#5b6b7a;dashed=1;dashPattern=6 4;strokeColor=#b08900;" edge="1" parent="1" source="n4" target="n0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0l0" value="Gi0/0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e0">
+          <mxGeometry x="-0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e0l1" value="Eth1/5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e0">
+          <mxGeometry x="0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;endArrow=none;startArrow=none;fontSize=9;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#5b6b7a;" edge="1" parent="1" source="n2" target="n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1l0" value="Gi1/0/49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e1">
+          <mxGeometry x="-0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e1l1" value="Gi1/0/1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e1">
+          <mxGeometry x="0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;endArrow=none;startArrow=none;fontSize=9;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#5b6b7a;" edge="1" parent="1" source="n1" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2l0" value="Gi1/0/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e2">
+          <mxGeometry x="-0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e2l1" value="Gi1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e2">
+          <mxGeometry x="0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="Po1 x2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;endArrow=none;startArrow=none;fontSize=9;labelBackgroundColor=#ffffff;strokeWidth=3;strokeColor=#036897;" edge="1" parent="1" source="n0" target="n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3l0" value="Po1&#10;Eth1/1 Eth1/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="-0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e3l1" value="Po1&#10;Te1/1/1 Te1/1/2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="0.65" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

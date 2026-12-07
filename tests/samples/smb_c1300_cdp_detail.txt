@@ -1,0 +1,54 @@
+---------------------------------------------
+Device-ID: 500101-AP01
+Advertisement version: 2
+Platform: cisco AIR-AP1832I-E-K9
+Capabilities: Router TransBridge
+Interface: gi6, Port ID (outgoing port): GigabitEthernet0
+Holdtime: 125
+Version: Cisco AP Software, ap1g4-k9w8 Version: 17.12.6.28
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 2014-2015 by Cisco Systems, Inc.
+Duplex: full
+Power drawn: 13800 milliwatts
+Primary Management Address: IP 10.10.10.191
+Addresses:
+          IP 10.10.10.191
+          IPv6 fe80::4e71:cff:fe00:1021 (link-local)
+---------------------------------------------
+Device-ID: SEP84802D001022
+Advertisement version: 2
+Platform: Cisco IP Phone 7821
+Capabilities: Host Phone TwoPortRelay
+Interface: gi9, Port ID (outgoing port): Port 1
+Holdtime: 121
+Version: sip78xx.12-8-1-0101-482.loads
+Duplex: full
+Power drawn: 3222 milliwatts
+Addresses:
+          IP 10.50.10.31
+---------------------------------------------
+Device-ID: LAB-101-SW04
+Advertisement version: 2
+Platform: cisco WS-C2960-48TC-S
+Capabilities: Switch IGMP
+Interface: gi47, Port ID (outgoing port): GigabitEthernet0/1
+Holdtime: 136
+Version: Cisco IOS Software, C2960 Software (C2960-LANLITEK9-M), Version 12.2(55)SE5, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyri
+Duplex: unknown
+Addresses:
+          IP 10.10.10.14
+---------------------------------------------
+Device-ID: LAB-101-SW01
+Advertisement version: 2
+Platform: cisco WS-C2960-24TC-S
+Capabilities: Switch IGMP
+Interface: gi49, Port ID (outgoing port): GigabitEthernet0/2
+Holdtime: 176
+Version: Cisco IOS Software, C2960 Software (C2960-LANLITEK9-M), Version 12.2(55)SE5, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyri
+Duplex: unknown
+Addresses:
+          IP 10.10.10.11

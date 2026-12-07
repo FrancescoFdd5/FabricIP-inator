@@ -1,0 +1,13 @@
+System capability legend:
+B - Bridge; R - Router; W - Wlan Access Point; T - telephone;
+D - DOCSIS Cable Device; H - Host; r - Repeater;
+TP - Two Ports MAC Relay; S - S-VLAN; C - C-VLAN; O - Other
+
+  Port        Device ID         Port ID          System Name    Capabilities  TTL
+--------- ----------------- ----------------- ----------------- ------------ -----
+gi2       ac:17:c8:00:10:23         1          MX67-01.LAB-101       R        98
+gi6       4c:71:0c:00:10:21        Gi0           500101-AP01         B        90
+gi9          10.50.10.31     84802D001022:P1   SEP84802D001022      B, T      171
+gi26          PC-USER1      4c:52:62:00:10:24                        O       2910
+gi47      cc:d5:39:00:10:25       Gi0/1         LAB-101-SW04         B        107
+gi49      04:da:d2:00:10:26       Gi0/2         LAB-101-SW01         B        96

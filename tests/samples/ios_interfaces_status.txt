@@ -1,0 +1,9 @@
+Port      Name               Status       Vlan       Duplex  Speed Type
+Gi1/0/1   Accesso piano 2    connected    trunk        full   1000 10/100/1000BaseTX
+Gi1/0/2                      notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/12  Telefono reception connected    220        a-full a-1000 10/100/1000BaseTX
+Gi1/0/20  AP sala riunioni   connected    trunk      a-full a-1000 10/100/1000BaseTX
+Gi1/0/24  esx-node-03 vmnic4 connected    trunk        full   1000 10/100/1000BaseTX
+Te1/1/1   Verso SW-CORE-01   connected    trunk        full    10G SFP-10GBase-SR
+Te1/1/2   Verso SW-CORE-01   connected    trunk        full    10G SFP-10GBase-SR
+Po1       Uplink core        connected    trunk        full    20G

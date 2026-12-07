@@ -1,0 +1,9 @@
+System Name: SW-SMB-01
+
+Local port    Device ID            Port ID                System Name       Capabilities  TTL
+------------  -------------------  ---------------------  ----------------  ------------  -----
+gi1           00:aa:bb:cc:dd:11    GigabitEthernet1/0/23  SW-ACCESS-01      B,R           97
+gi2           00:aa:bb:cc:dd:12    GigabitEthernet1/0/23  SW-ACCESS-02      B,R           112
+gi14          00:11:22:33:44:55    1                      HP LaserJet M507  S             114
+
+Total entries displayed: 3

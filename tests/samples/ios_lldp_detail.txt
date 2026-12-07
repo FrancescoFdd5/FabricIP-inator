@@ -1,0 +1,38 @@
+------------------------------------------------
+Local Intf: Gi1/0/49
+Chassis id: 10.0.0.11
+Port id: Gi1/0/1
+Port Description: Uplink ad accesso piano 2
+System Name: SW-DIST-01
+
+System Description:
+Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.9.4a
+
+Time remaining: 97 seconds
+System Capabilities: B,R
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 10.0.0.11
+Auto Negotiation - supported, enabled
+Physical media capabilities:
+    1000baseT(FD)
+Media Attachment Unit type: 30
+Vlan ID: 1
+
+------------------------------------------------
+Local Intf: Gi1/0/24
+Chassis id: 0050.56aa.bb01
+Port id: vmnic4
+Port Description: not advertised
+System Name: esx-node-03
+
+System Description:
+VMware ESXi 8.0.2 build-23305546
+
+Time remaining: 101 seconds
+System Capabilities: S
+Enabled Capabilities: S
+Management Addresses:
+    IP: 10.40.0.23
+Auto Negotiation - supported, enabled
+Vlan ID: 1
