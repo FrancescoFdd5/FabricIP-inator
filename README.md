@@ -5,7 +5,7 @@ agli apparati via SSH o telnet, legge quello che i protocolli di vicinato
 gia' sanno -- chi e' attaccato a quale porta -- e ne ricava una mappa
 interattiva, un diagramma modificabile e l'inventario in CSV.
 
-Autore: **Console di Spilamberto** · Versione: **1.2.0** ·
+Autore: **Console di Spilamberto** · Versione: **1.2.1** ·
 [Scarica l'exe per Windows](https://github.com/FrancescoFdd5/FabricIP-inator/releases/latest)
 
 Piattaforme coperte: **IOS / IOS-XE**, **NX-OS**, **IOS-XR**, **CBS / SG**
@@ -51,7 +51,7 @@ solo il sorgente.
 
 ### Con l'exe (Windows, senza installare niente)
 
-1. Scarica `FabricIP-inator-1.2.0.exe` dalla pagina
+1. Scarica `FabricIP-inator-1.2.1.exe` dalla pagina
    [Releases](https://github.com/FrancescoFdd5/FabricIP-inator/releases/latest).
    E' un file solo, con dentro Python e tutte le librerie.
 2. Doppio clic: si apre la finestra.

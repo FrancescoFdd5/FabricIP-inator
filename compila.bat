@@ -93,6 +93,13 @@ rem  propria versione anche quando gira da solo, lontano dal progetto.
 rem  --collect-all netmiko prende anche i file di dati dei driver, che
 rem  l'analisi automatica delle dipendenze non vede.
 rem
+rem  numpy e PIL il programma non li importa mai, ma l'analisi li trascina
+rem  dentro lo stesso: sono 40 MB su 90.  Un exe "onefile" a ogni avvio
+rem  scompatta tutto in TEMP e l'antivirus controlla file per file, quindi
+rem  ogni libreria in piu' allunga l'apertura.  Per lo stesso motivo non si
+rem  includono i modelli di ntc_templates (quasi mille file): servono solo
+rem  a TextFSM, che i parser del programma non usano.
+rem
 rem  Il percorso di version.txt e del file di avvio e' scritto intero
 rem  (%~dp0 = questa cartella) e non accorciato: --specpath sposta lo .spec
 rem  in build\temp, e PyInstaller risolve i percorsi relativi a partire da
@@ -107,7 +114,8 @@ if exist "build\%NOME%.exe" del /q "build\%NOME%.exe"
     --specpath "build\temp" ^
     --add-data "%~dp0version.txt;." ^
     --collect-all netmiko ^
-    --collect-all ntc_templates ^
+    --exclude-module numpy ^
+    --exclude-module PIL ^
     "%~dp0fabricip_inator.py"
 
 if errorlevel 1 goto :fallita
